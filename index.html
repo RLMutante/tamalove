@@ -3,248 +3,306 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TAMALOVE · Hot tamales and a little Christmas for Skid Row</title>
-<meta name="description" content="Wednesday, December 23, 11 am to 2 pm at 647 S San Pedro St, Los Angeles. Join us to hand out 1,500 hot tamales on Skid Row, or donate.">
-<meta property="og:title" content="TAMALOVE · December 23 on Skid Row">
-<meta property="og:description" content="1,500 hot tamales, 50 pairs of hands. Sign up to volunteer or donate.">
-<meta property="og:image" content="https://tamalove.org/img/2026-portada.jpg">
+<title>TAMALOVE 2026 · Thank you. 1,300 hot tamales on Skid Row</title>
+<meta name="description" content="On December 23, 2026, more than 50 volunteers handed out 1,300 hot tamales on Skid Row, Los Angeles. Watch the video, see the photos and the numbers.">
+<meta property="og:title" content="TAMALOVE 2026 · Thank you">
+<meta property="og:description" content="More than 50 volunteers, 1,300 hot tamales, one afternoon on Skid Row. Watch the video.">
+<meta property="og:image" content="https://tamalove.org/img/d23-grupo.jpg">
 <meta property="og:url" content="https://tamalove.org/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;600;800&amp;family=Permanent+Marker&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f2e8d5;font-family:Archivo,sans-serif;color:#1a1a1a}
+img{max-width:100%}
 a{color:#1a1a1a}a:hover{color:#c8102e}
+.wrap{max-width:1240px;margin:0 auto;padding-left:40px;padding-right:40px;box-sizing:border-box}
+.anton{font-family:Anton,sans-serif;font-weight:400}
+.marker{font-family:'Permanent Marker',cursive}
+.big{font-family:Anton,sans-serif;font-weight:400;font-size:88px;line-height:.95;margin:0}
+.kicker{font-weight:800;font-size:13px;letter-spacing:.12em}
+p{margin:0}
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;border-bottom:4px solid #1a1a1a;flex-wrap:wrap;gap:16px}
+.nav .links{display:flex;gap:26px;font-weight:800;font-size:15px;letter-spacing:.08em;flex-wrap:wrap}
+.nav .links a{text-decoration:none}
+.nav .cta{background:#1a1a1a;color:#f2e8d5;padding:8px 14px;margin:-8px 0}
+.nav .cta:hover{color:#f2e8d5;background:#c8102e}
+/* hero */
+.hero{position:relative;border:4px solid #1a1a1a;min-height:660px;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,10,.8),rgba(20,14,10,0) 60%)}
+.hcont{position:relative;padding:40px 44px;max-width:720px;display:flex;flex-direction:column;gap:16px}
+.hlogo{width:300px;height:auto}
+.badge{align-self:flex-start;background:#c8102e;color:#fff;font-family:Anton,sans-serif;font-size:28px;line-height:1;letter-spacing:.02em;padding:10px 16px;white-space:nowrap}
+.hero h1{margin:0;font-family:Anton,sans-serif;font-weight:400;font-size:64px;line-height:.95;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+/* stats bar */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:4px solid #1a1a1a}
+.stats>div{padding:24px 20px;border-right:4px solid #1a1a1a}
+.stats>div:first-child{padding-left:0}
+.stats>div:last-child{border-right:none;padding-right:0;display:flex;align-items:center}
+.stats .n{font-family:Anton,sans-serif;font-size:56px;line-height:1;color:#c8102e}
+.stats .l{font-weight:800;font-size:13px;letter-spacing:.1em;margin-top:6px}
+.btn{display:block;text-align:center;text-decoration:none;font-family:Anton,sans-serif;font-size:24px;padding:14px 20px}
+.btn.dark{background:#1a1a1a;color:#f2e8d5}.btn.dark:hover{background:#c8102e;color:#fff}
+.btn.red{background:#c8102e;color:#fff}.btn.red:hover{background:#1a1a1a;color:#f2e8d5}
+.btn.line{border:4px solid #c8102e;color:#c8102e;padding:10px 20px}
+/* video */
+.video{background:#1a1a1a;color:#f2e8d5;margin-top:56px}
+.video .in{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:56px;align-items:center;justify-content:center}
+.video .txt{flex:1 1 380px;max-width:520px;display:flex;flex-direction:column;gap:22px}
+.video .txt p{font-size:20px;line-height:1.55;color:#d9ccb3}
+.player{flex:0 1 460px;width:460px;max-width:100%;border:4px solid #f2e8d5;background:#000;box-sizing:border-box}
+.player video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+/* story */
+.story{padding-top:90px;padding-bottom:70px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
+.story h2{flex:1 1 360px;color:#c8102e;font-size:96px;line-height:.92}
+.story .body{flex:1 1 520px;display:flex;flex-direction:column;gap:20px;font-size:20px;line-height:1.6}
+.story .marker{font-size:30px;line-height:1.2}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:260px;grid-auto-flow:dense;gap:14px}
+.gal figure{margin:0;position:relative;border:4px solid #1a1a1a;background:#1a1a1a;grid-row:span 2;overflow:hidden}
+.gal figure.l{grid-row:span 1}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(26,26,26,.6);color:#f2e8d5;font-size:12px;font-weight:500;padding:3px 7px;max-width:85%}
+.gal .card{background:#c8102e;color:#f2e8d5;border:4px solid #1a1a1a;padding:26px;display:flex;align-items:flex-end}
+.gal .card div{font-family:Anton,sans-serif;font-size:36px;line-height:1.02}
+/* numbers */
+.numbers{padding-top:100px}
+.numgrid{display:flex;flex-wrap:wrap;gap:24px;margin-top:28px}
+.ledger{flex:1.3 1 520px;background:#fff;border:4px solid #1a1a1a;padding:32px 36px;box-sizing:border-box}
+.ledger table{width:100%;border-collapse:collapse;font-size:18px}
+.ledger td{padding:12px 0;border-bottom:2px solid #e3d6bd;vertical-align:top}
+.ledger td.amt{text-align:right;font-weight:800;white-space:nowrap;padding-left:16px}
+.ledger tr.sub td{border-bottom:4px solid #1a1a1a;font-weight:800}
+.ledger tr.total td{border-bottom:none;font-family:Anton,sans-serif;font-weight:400;font-size:28px;color:#c8102e;padding-top:18px}
+.ledger .note{font-size:14px;color:#6b5d45;font-weight:400}
+.side{flex:1 1 320px;display:flex;flex-direction:column;gap:24px}
+.tile{border:4px solid #1a1a1a;padding:26px;box-sizing:border-box}
+.tile .n{font-family:Anton,sans-serif;font-size:64px;line-height:1}
+.tile .l{font-size:16px;line-height:1.5;margin-top:8px}
+/* history */
+.history{padding-top:100px}
+.hgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.year{border:4px solid #1a1a1a;background:#fff8ec;display:flex;flex-direction:column}
+.year .top{display:flex;gap:20px;padding:26px;align-items:flex-start}
+.year .short{flex:0 0 200px;aspect-ratio:9/16;position:relative;border:4px solid #1a1a1a;background:#000}
+.year .short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.year .y{font-family:Anton,sans-serif;font-size:72px;line-height:.9;color:#c8102e}
+.year .h{font-family:Anton,sans-serif;font-size:30px;line-height:1.05;margin:8px 0 12px}
+.year p{font-size:16px;line-height:1.6}
+.year .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:4px solid #1a1a1a;margin-top:auto}
+.year .pics img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+/* next */
+.next{margin-top:100px;background:#c8102e;color:#f2e8d5}
+.next .in{padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
+.next .big{font-size:96px}
+.next p{font-size:20px;line-height:1.55;max-width:560px}
+.next .acts{display:flex;flex-direction:column;gap:12px;min-width:280px}
+.foot{background:#1a1a1a;color:#f2e8d5}
+.foot .in{padding-top:56px;padding-bottom:56px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
+.foot a{color:#f2e8d5}
+@media (max-width:900px){.hgrid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(2){border-right:none}.stats>div:nth-child(-n+2){border-bottom:4px solid #1a1a1a}.stats>div:nth-child(3){padding-left:0}}
 @media (max-width:720px){
-.badge{font-size:18px !important;padding:7px 10px !important;white-space:nowrap}
-
-.navlinks .hm{display:none}
-.hero{min-height:560px!important}.hero h1{font-size:28px!important}.hero img.hlogo{width:200px!important}
-.big{font-size:52px!important}.footr{align-items:flex-start!important}.gform{height:2300px!important}#watch a div[style*="72px"]{width:56px!important;height:56px!important;margin:-28px 0 0 -28px!important}.foot{font-size:38px!important}.care{min-height:280px!important}
-.mosaic{display:none!important}.mosaicm{display:flex!important}
-.dayg{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-.info>div{border-right:none!important;padding-left:0!important;border-bottom:4px solid #1a1a1a}
-.pad{padding-left:24px!important;padding-right:24px!important}
-.info{text-align:center;border-bottom:none!important}
-.info>div{padding-right:0!important}
-.info>div:last-child{border-bottom:none!important}
-.hcont{padding:28px 20px!important;align-items:center;text-align:center;max-width:none!important;width:100%;box-sizing:border-box}
-.hcont .badge{align-self:center!important}
+.wrap{padding-left:24px;padding-right:24px}
+.nav .links .hm{display:none}
+.hero{min-height:560px}.hcont{padding:28px 20px;align-items:center;text-align:center;width:100%;box-sizing:border-box;max-width:none}
+.hlogo{width:200px}.badge{align-self:center;font-size:18px;padding:7px 10px}.hero h1{font-size:36px}
+.big,.story h2,.next .big{font-size:54px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:none}
+.stats>div{padding:16px 6px!important;text-align:center;border-bottom:4px solid #1a1a1a}
+.stats>div:nth-child(2){border-right:4px solid #1a1a1a!important}
+.stats>div:nth-child(3){border-right:none}
+.stats>div:last-child{grid-column:1/-1;display:block;border-bottom:none;padding:18px 0!important}
+.stats .n{font-size:34px}.stats .l{font-size:10px;letter-spacing:.06em}
+.video .in{padding-top:56px;padding-bottom:56px;gap:32px}
+.video .txt p{font-size:18px}
+.story{padding-top:64px;padding-bottom:48px;gap:28px}.story .body{font-size:18px}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:10px}.gal .card{padding:16px}.gal .card div{font-size:24px}.gal .card.w{grid-column:1/-1}
+.gal figcaption{font-size:10px}
+.numbers,.history{padding-top:72px}
+.ledger{padding:22px 20px}.ledger table{font-size:16px}
+.year .top{flex-direction:column;align-items:stretch}.year .short{flex:none;width:70%;align-self:center}
+.next{margin-top:72px}.foot .in{align-items:flex-start}
 }
-summary::-webkit-details-marker{display:none}
 </style>
-
-<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
 </head>
 <body>
 
-<div style="width: 100%; background: #f2e8d5; font-family: Archivo, sans-serif; color: #1a1a1a">
-  <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #1a1a1a; flex-wrap: wrap; gap: 16px">
-    <img src="img/logo-negro.png" alt="TAMALOVE" style="height: 46px; width: auto">
-    <div class="navlinks" style="display: flex; gap: 26px; font-weight: 800; font-size: 15px; letter-spacing: 0.08em; flex-wrap: wrap">
-      <a href="#story" class="hm" style="text-decoration: none">OUR STORY</a><a href="#watch" class="hm" style="text-decoration: none">WATCH</a><a href="#where" class="hm" style="text-decoration: none">MAP</a><a href="#faq" class="hm" style="text-decoration: none">FAQ</a><a class="hm" href="https://www.gofundme.com/f/TAMALOVE" target="_blank" rel="noopener" style="text-decoration: none; color: #c8102e">DONATE</a>
-      <a href="#signup" style="text-decoration: none; background: #1a1a1a; color: #f2e8d5; padding: 8px 14px; margin: -8px 0">SIGN UP</a>
-    </div>
+<div class="wrap nav">
+  <img src="img/logo-negro.png" alt="TAMALOVE" style="height:46px;width:auto">
+  <div class="links">
+    <a href="#story" class="hm">THE DAY</a><a href="#photos" class="hm">PHOTOS</a><a href="#numbers" class="hm">NUMBERS</a><a href="#history" class="hm">OUR STORY</a>
+    <a href="#video" class="cta">WATCH THE VIDEO</a>
   </div>
+</div>
 
-  <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 32px 40px 0">
-    <div class="hero" style="position: relative; border: 4px solid #1a1a1a; min-height: 640px; display: flex; align-items: flex-end">
-      <img src="img/2026-portada.jpg" alt="A neighbor receives a tamal at the TAMALOVE table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-      <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,14,10,.72), rgba(20,14,10,0) 55%)"></div>
-      <div class="hcont" style="position: relative; padding: 40px 44px; max-width: 640px; display: flex; flex-direction: column; gap: 16px">
-        <img src="img/logo-blanco.png" class="hlogo" alt="TAMALOVE" style="width: 340px; max-width: 100%; height: auto">
-        <div class="badge" style="align-self: flex-start; background: #c8102e; color: #fff; font-family: Anton, sans-serif; font-size: 30px; line-height: 1; letter-spacing: 0.02em; padding: 10px 16px">DECEMBER 23, 2026</div>
-        <h1 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 44px; line-height: 0.98; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.45)">HOT TAMALES AND A LITTLE CHRISTMAS FOR SKID ROW</h1>
-      </div>
-    </div>
-  </div>
-
-  <div class="info pad" style="max-width: 1240px; margin: 0 auto; padding: 0 40px; display: flex; flex-wrap: wrap; border-bottom: 4px solid #1a1a1a">
-    <div style="flex: 1 1 260px; padding: 26px 24px 26px 0; border-right: 4px solid #1a1a1a"><div style="font-weight: 800; font-size: 13px; letter-spacing: 0.1em">WHEN</div><div style="font-family: Anton, sans-serif; font-size: 38px; line-height: 1.05">WED DEC 23<br>11 AM–2 PM</div></div>
-    <div style="flex: 1 1 300px; padding: 26px 24px; border-right: 4px solid #1a1a1a"><div style="font-weight: 800; font-size: 13px; letter-spacing: 0.1em">WHERE</div><div style="font-family: Anton, sans-serif; font-size: 38px; line-height: 1.05">647 S SAN PEDRO ST<br>LOS ANGELES</div></div>
-    <div style="flex: 1 1 280px; padding: 26px 0 26px 24px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
-      <a href="#signup" style="background: #1a1a1a; color: #f2e8d5; text-decoration: none; font-family: Anton, sans-serif; font-size: 26px; padding: 14px 20px; text-align: center">SIGN UP TO VOLUNTEER</a>
-      <a href="https://www.gofundme.com/f/TAMALOVE" target="_blank" rel="noopener" style="border: 4px solid #c8102e; color: #c8102e; text-decoration: none; font-family: Anton, sans-serif; font-size: 26px; padding: 10px 20px; text-align: center">DONATE</a>
-    </div>
-  </div>
-
-  <div id="watch" style="background: #1a1a1a; color: #f2e8d5; margin-top: 48px">
-    <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 80px 40px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-      <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
-        <h2 class="big" style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 84px; line-height: 0.95">WATCH</h2>
-        <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #d9ccb3; max-width: 460px">Two short videos tell you more than this whole page. Last year, when we handed out 1,000 tamales, and our first year, 2024, when it all started with one cooler and a lot of gloves.</p>
-      </div>
-      <div style="flex: 1 1 520px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 620px">
-        <div style="position: relative; aspect-ratio: 9 / 16; border: 4px solid #f2e8d5; display: block; box-sizing: border-box; background: #000"><iframe src="https://www.youtube.com/embed/If1SiCDUPpc" title="TAMALOVE 2025" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
-        <div style="position: relative; aspect-ratio: 9 / 16; border: 4px solid #f2e8d5; display: block; box-sizing: border-box; background: #000"><iframe src="https://www.youtube.com/embed/Wu3XEQaVt9o" title="YEAR ONE · 2024" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0"></iframe></div>
-      </div>
-    </div>
-  </div>
-
-  <div id="story" class="pad" style="max-width: 1240px; margin: 0 auto; padding: 90px 40px 70px; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-    <h2 class="big" style="flex: 1 1 380px; margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 92px; line-height: 0.92; color: #c8102e">1,500<br>TAMALES.<br>50 PAIRS<br>OF HANDS.</h2>
-    <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 20px; font-size: 20px; line-height: 1.6">
-      <div style="font-family: 'Permanent Marker', cursive; font-size: 30px; line-height: 1.2">Thank you for being here.</div>
-      <p style="margin: 0">Every year a group of families brings hot tamales to our neighbors living on the streets of Skid Row before Christmas. Kids, parents, grandparents, friends of friends. This year we want to hand out 1,500, and we need about 50 volunteers.</p>
-      <p style="margin: 0">Our tamales come from a street vendor from Oaxaca, so every tamal you hand out also supports her small business.</p>
-    </div>
-  </div>
-
-  <div class="mosaic pad" style="max-width: 1240px; margin: 0 auto; padding: 0 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 230px; gap: 14px">
-    <figure class="wide" style="margin: 0; grid-column: span 2; grid-row: span 2; position: relative; border: 4px solid #1a1a1a"><img src="img/2026-retrato-mujer.jpg" alt="A neighbor waves hello at the TAMALOVE table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Hello, neighbor. Last year at our table.</figcaption></figure>
-    <figure style="margin: 0; grid-column: span 2; position: relative; border: 4px solid #1a1a1a"><img src="img/2026-mesa-carpa.jpg" alt="Volunteers serving under the tent" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Under the tent: plates, water and hot tamales.</figcaption></figure>
-    <figure style="margin: 0; position: relative; border: 4px solid #1a1a1a"><img src="img/2026-selfie-grupal.jpg" alt="Volunteer families taking a group selfie" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Volunteers of every age.</figcaption></figure>
-    <div style="background: #c8102e; color: #f2e8d5; border: 4px solid #1a1a1a; padding: 22px; display: flex; flex-direction: column; justify-content: flex-end"><div style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1">FAMILIES, FRIENDS AND KIDS. ALL WELCOME.</div></div>
-    <figure class="wide" style="margin: 0; grid-column: span 3; position: relative; border: 4px solid #1a1a1a"><img src="img/2026-mesa-reparto.jpg" alt="Handing out tamales at the painted table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Last year: 1,000 tamales, one plate at a time.</figcaption></figure>
-    <figure style="margin: 0; grid-row: span 2; position: relative; border: 4px solid #1a1a1a"><img src="img/ano1-chavos-mesa-recorte.jpg" alt="Young volunteers at the cooler" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Year one: one cooler and a lot of gloves.</figcaption></figure>
-    <figure style="margin: 0; position: relative; border: 4px solid #1a1a1a"><img src="img/pintando-letrero.jpg" alt="Painting the sign" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Painting the signs by hand.</figcaption></figure>
-    <figure style="margin: 0; position: relative; border: 4px solid #1a1a1a"><img src="img/ano1-selfie-letreros.jpg" alt="Holding the hand-painted signs at night" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Free tamales and Feliz Navidad.</figcaption></figure>
-    <figure style="margin: 0; position: relative; border: 4px solid #1a1a1a"><img src="img/ano1-mesa-preparando-1.jpg" alt="Preparing plates at the table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><figcaption style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; letter-spacing: 0.02em; padding: 3px 7px; max-width: 85%">Getting the plates ready.</figcaption></figure>
-  </div>
-
-  <div class="mosaicm pad" style="display: none; max-width: 1240px; margin: 0 auto; padding: 0 40px; flex-direction: column; gap: 12px">
-    <div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 4 / 5"><img src="img/2026-retrato-mujer.jpg" alt="A neighbor waves hello at the TAMALOVE table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%"><div style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; padding: 3px 7px">Hello, neighbor. Last year at our table.</div></div>
-    <div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 4 / 3"><img src="img/2026-mesa-carpa.jpg" alt="Volunteers serving under the tent" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><div style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; padding: 3px 7px">Under the tent: plates, water and hot tamales.</div></div>
-    <div style="background: #c8102e; color: #f2e8d5; border: 4px solid #1a1a1a; padding: 22px"><div style="font-family: Anton, sans-serif; font-size: 34px; line-height: 1.05">FAMILIES, FRIENDS AND KIDS. ALL WELCOME.</div></div>
-    <div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 4 / 5"><img src="img/2026-selfie-grupal.jpg" alt="Volunteer families taking a group selfie" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><div style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; padding: 3px 7px">Volunteers of every age.</div></div>
-    <div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 4 / 3"><img src="img/2026-mesa-reparto.jpg" alt="Handing out tamales at the painted table" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><div style="position: absolute; left: 8px; bottom: 8px; background: rgba(26,26,26,0.6); color: #f2e8d5; font-size: 11px; font-weight: 500; padding: 3px 7px">Last year: 1,000 tamales, one plate at a time.</div></div>
-    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 1 / 1"><img src="img/pintando-letrero.jpg" alt="Painting the sign" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div><div style="position: relative; border: 4px solid #1a1a1a; aspect-ratio: 1 / 1"><img src="img/ano1-selfie-letreros.jpg" alt="Holding the hand-painted signs" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div></div>
-  </div>
-
-  <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 70px 40px 0; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-    <div class="big" style="flex: 1 1 360px; font-family: Anton, sans-serif; font-size: 80px; line-height: 0.95">LAST YEAR:<br><span style="color: #c8102e">1,000 TAMALES.</span><br>17 DONORS.</div>
-    <div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
-      <p style="margin: 0; font-family: 'Permanent Marker', cursive; font-size: 28px; line-height: 1.3">"Made with care, shared with dignity, and offered as a small gesture of warmth and love."</p>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6">That is how we wrote it to our donors after December 23, 2025. This year we want to go further: 1,500 tamales, more hands and the same warmth.</p>
-    </div>
-  </div>
-
-  <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 90px 40px 0; display: flex; flex-wrap: wrap; gap: 0">
-    <div class="care" style="flex: 1 1 460px; min-height: 420px; position: relative; border: 4px solid #1a1a1a"><img src="img/letrero-tamalove-free.jpg" alt="TAMALOVE FREE sign painted with stencils" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></div>
-    <div style="flex: 1 1 460px; background: #fff8ec; border: 4px solid #1a1a1a; padding: 44px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 16px">
-      <div style="font-family: Anton, sans-serif; font-size: 46px; line-height: 1">HOW WE TAKE CARE OF EACH OTHER</div>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6">Every tamal goes on a paper plate with a napkin, and the foil stays in the cooler. We ask before giving and let people who are sleeping rest. We walk with our team the whole time, and we only take photos of people who say yes.</p>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6">Kids under 16 are very welcome at our home base table with a parent.</p>
-    </div>
-  </div>
-
-  <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 60px 40px 0; display: flex; flex-wrap: wrap; gap: 24px">
-    <div style="flex: 2 1 560px; border: 4px solid #1a1a1a; padding: 36px; display: flex; flex-direction: column; gap: 22px">
-      <div style="font-family: Anton, sans-serif; font-size: 46px; line-height: 1">THE DAY</div>
-      <div class="dayg" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 24px">
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #c8102e; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px; color: #c8102e">11:00</div><div style="font-size: 16px; line-height: 1.45">Arrive, meet your team and hear a short welcome talk</div></div>
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #c8102e; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px; color: #c8102e">11:30</div><div style="font-size: 16px; line-height: 1.45">Hot tamales arrive. Everyone helps fill the coolers</div></div>
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #c8102e; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px; color: #c8102e">12:00</div><div style="font-size: 16px; line-height: 1.45">Teams head out with coolers and music</div></div>
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #1a1a1a; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px">12:45</div><div style="font-size: 16px; line-height: 1.45">Back to base to refill the coolers</div></div>
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #1a1a1a; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px">1:45</div><div style="font-size: 16px; line-height: 1.45">Every team back at base</div></div>
-        <div style="display: flex; flex-direction: column; gap: 4px; border-top: 4px solid #1a1a1a; padding-top: 10px"><div style="font-family: Anton, sans-serif; font-size: 30px">2:00</div><div style="font-size: 16px; line-height: 1.45">Big hug and Merry Christmas</div></div>
-      </div>
-    </div>
-    <div style="flex: 1 1 300px; background: #1a1a1a; color: #f2e8d5; padding: 36px; display: flex; flex-direction: column; gap: 14px">
-      <div style="font-family: Anton, sans-serif; font-size: 40px; line-height: 1">WHAT TO BRING</div>
-      <p style="margin: 0; font-size: 17px; line-height: 1.6">Gloves, closed-toe shoes with thick soles, a charged phone and an umbrella, just in case. If you have them, bring a cooler on wheels and a portable speaker for your team. Leave valuables at home. We bring the tamales and the plates.</p>
-    </div>
-  </div>
-
-  <div id="where" class="pad" style="max-width: 1240px; margin: 0 auto; padding: 60px 40px 0; display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
-    <div style="flex: 2 1 560px; border: 4px solid #1a1a1a; background: #e9dcc3; display: flex; flex-direction: column">
-      <svg viewBox="0 0 640 420" role="img" aria-label="Map of Skid Row: TAMALOVE base at 647 S San Pedro St, between 6th and 7th Streets" style="width: 100%; height: auto; display: block">
-        <rect x="0" y="0" width="640" height="420" fill="#e9dcc3"></rect>
-        <rect x="150" y="48" width="400" height="230" fill="#c8102e" fill-opacity="0.08" stroke="#c8102e" stroke-width="2.5" stroke-dasharray="8 7"></rect>
-        <g stroke="#fff8ec" stroke-width="16" stroke-linecap="square">
-          <line x1="0" y1="70" x2="640" y2="70"></line><line x1="0" y1="200" x2="640" y2="200"></line><line x1="0" y1="330" x2="640" y2="330"></line>
-          <line x1="70" y1="0" x2="70" y2="420"></line><line x1="180" y1="0" x2="180" y2="420"></line><line x1="420" y1="0" x2="420" y2="420"></line><line x1="530" y1="0" x2="530" y2="420"></line>
-        </g>
-        <line x1="300" y1="0" x2="300" y2="420" stroke="#1a1a1a" stroke-width="16"></line>
-        <g font-family="Archivo, sans-serif" font-weight="800" font-size="12" letter-spacing="1" fill="#5e4f37">
-          <text x="586" y="64">5TH ST</text><text x="586" y="194">6TH ST</text><text x="586" y="324">7TH ST</text>
-          <text x="76" y="410">WALL ST</text><text x="186" y="410">SAN JULIAN</text><text x="426" y="410">CROCKER</text><text x="536" y="410">TOWNE AVE</text>
-          <text x="306" y="410" fill="#1a1a1a">SAN PEDRO ST</text>
-          <text x="160" y="40" fill="#c8102e">WHERE OUR TEAMS WALK</text>
-        </g>
-        <circle cx="300" cy="262" r="30" fill="#c8102e" stroke="#1a1a1a" stroke-width="4"></circle>
-        <path d="M300 276 C 286 266 282 258 288 252 C 293 247 299 250 300 255 C 301 250 307 247 312 252 C 318 258 314 266 300 276 Z" fill="#f2e8d5"></path>
-        <rect x="338" y="238" width="210" height="50" fill="#1a1a1a"></rect>
-        <text x="350" y="256" font-family="Archivo, sans-serif" font-weight="800" font-size="11" letter-spacing="1" fill="#f2b8c0">TAMALOVE BASE</text>
-        <text x="350" y="279" font-family="Anton, sans-serif" font-size="20" fill="#f2e8d5">647 S SAN PEDRO ST</text>
-      </svg>
-      <div style="border-top: 4px solid #1a1a1a; padding: 14px 18px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; background: #f2e8d5">
-        <div style="font-size: 14px; line-height: 1.45">Between 6th and 7th Street, Downtown LA.<br>Parking: paid lots nearby, about $9 to $11 for the day on SpotHero (prices can change, booking ahead helps): <a href="https://maps.google.com/?q=726+San+Julian+St,+Los+Angeles,+CA+90014" style="color: #c8102e; font-weight: 800">726 San Julian St</a> (2 blocks away) or <a href="https://maps.google.com/?q=212+E+7th+St,+Los+Angeles,+CA+90014" style="color: #c8102e; font-weight: 800">212 E 7th St</a>. Carpool if you can.</div>
-        <a href="https://maps.google.com/?q=647+S+San+Pedro+St,+Los+Angeles,+CA+90014" style="background: #1a1a1a; color: #f2e8d5; text-decoration: none; font-family: Anton, sans-serif; font-size: 18px; padding: 10px 16px">OPEN IN GOOGLE MAPS</a>
-      </div>
-    </div>
-    <div id="donate" style="flex: 1 1 320px; background: #c8102e; color: #f2e8d5; border: 4px solid #1a1a1a; padding: 32px; display: flex; flex-direction: column; gap: 14px">
-      <div style="position: relative; background: #fff; border: 4px solid #1a1a1a; overflow: hidden">
-        <img src="img/delantal.jpg" alt="Red TAMALOVE apron with the white logo and tamalove.org" style="display: block; width: 100%; height: 340px; object-fit: contain; padding: 14px 0 0; box-sizing: border-box">
-        <div style="position: absolute; left: 0; top: 0; background: #1a1a1a; color: #f2e8d5; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; padding: 6px 10px">YOUR TAMALOVE APRON</div>
-      </div>
-      <div style="font-family: Anton, sans-serif; font-size: 40px; line-height: 1">KEEP IT OR PASS IT ON</div>
-      <p style="margin: 0; font-size: 16px; line-height: 1.55">Your apron is yours to keep with a $25 contribution (Venmo @Marly-Figueroa). If that's not possible this year, no worries at all! Just drop it in the TAMALOVE box at the end of the day so it can serve another volunteer next year. ❤</p>
-      <p style="margin: 0; font-size: 16px; line-height: 1.55">Can't come on the 23rd? Help us buy the tamales. Last year 17 donors made 1,000 tamales possible. Every $15 puts ten more in someone's hands.</p>
-      <a href="https://www.gofundme.com/f/TAMALOVE" style="margin-top: auto; background: #f2e8d5; color: #c8102e; text-decoration: none; font-family: Anton, sans-serif; font-size: 22px; padding: 12px 18px; text-align: center">DONATE ON GOFUNDME</a>
-    </div>
-  </div>
-
-  <div id="faq" class="pad" style="max-width: 1240px; margin: 0 auto; padding: 90px 40px 0">
-    <h2 style="margin: 0 0 24px; font-family: Anton, sans-serif; font-weight: 400; font-size: 88px; line-height: 0.95" class="big">QUESTIONS</h2>
-    <div style="max-width: 860px">
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>CAN I BRING MY KIDS?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">Yes. Families are the heart of TAMALOVE. Kids come with a parent or guardian and stay on the same team with them the whole time.</p>
-      </details>
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>WHAT IF IT RAINS?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">Bring an umbrella, we'll have ours too. If the weather changes the plan, we'll let you know the day before, the way you chose in the sign-up form.</p>
-      </details>
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>WHERE DO I PARK?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">Paid lots nearby run about $9 to $11 for the day: 726 San Julian St (2 blocks from the base) or 212 E 7th St. Prices can change; you can book ahead on SpotHero. Carpooling with your group makes it easier and cheaper.</p>
-      </details>
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>DO I HAVE TO PAY FOR THE APRON?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">No. Everyone gets one to wear on the day. With a $25 contribution on Venmo (@Marly-Figueroa) it's yours to keep. If not, just drop it in the TAMALOVE box at the end of the day so another volunteer can use it next year.</p>
-      </details>
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>IS IT SAFE?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">Skid Row is home to thousands of neighbors experiencing homelessness, some of them dealing with addiction or mental illness. Most people are grateful and kind, and we keep a few simple precautions: you always walk with your team, and we'll go over everything in a short welcome talk that morning. There's a first-aid kit at the base table.</p>
-      </details>
-      <details style="border: 4px solid #1a1a1a; background: #fff; margin-bottom: 12px">
-        <summary style="cursor: pointer; padding: 16px 20px; font-family: Anton, sans-serif; font-size: 22px; list-style: none; display: flex; justify-content: space-between; gap: 12px"><span>CAN I ARRIVE LATE OR LEAVE EARLY?</span><span style="color: #c8102e">+</span></summary>
-        <p style="margin: 0; padding: 0 20px 18px; font-size: 16px; line-height: 1.6">Try to be there at 11:00 so you meet your team and hear the welcome talk. If you need to leave early, just tell your team before you go.</p>
-      </details>
-    </div>
-  </div>
-
-  <div id="signup" class="pad" style="max-width: 1240px; margin: 0 auto; padding: 90px 40px; display: flex; flex-wrap: wrap; gap: 48px">
-    <div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 18px">
-      <h2 style="margin: 0; font-family: Anton, sans-serif; font-weight: 400; font-size: 88px; line-height: 0.95" class="big">SAVE YOUR SPOT</h2>
-      <div style="font-weight: 800; font-size: 18px; color: #c8102e">SIGN-UPS OPEN UNTIL WEDNESDAY, DECEMBER 23</div>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6">Come with your family or friends and we will keep you on the same team.</p>
-      <img src="img/2026-selfie-grupal.jpg" alt="Volunteer families smiling at the table" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 4px solid #1a1a1a; box-sizing: border-box">
-    </div>
-    <div style="flex: 1.4 1 480px; background: #fff; border: 4px solid #1a1a1a; display: flex; flex-direction: column">
-      <div style="background: #c8102e; color: #f2e8d5; padding: 18px 24px; font-family: Anton, sans-serif; font-size: 26px">TAMALOVE 2026 · VOLUNTEER SIGN-UP</div>
-      <iframe src="https://docs.google.com/forms/d/1gleYS2Cnu9QDXx0w82c0YOQ_0-yC8DzWbDaL6ahRn00/viewform?embedded=true" title="TAMALOVE volunteer sign-up form" loading="lazy" class="gform" style="width: 100%; height: 1900px; border: 0; display: block">Loading…</iframe>
-      <a href="https://docs.google.com/forms/d/1gleYS2Cnu9QDXx0w82c0YOQ_0-yC8DzWbDaL6ahRn00/viewform" style="background: #1a1a1a; color: #f2e8d5; text-decoration: none; font-family: Anton, sans-serif; font-size: 20px; padding: 12px 20px; text-align: center">FORM NOT LOADING? OPEN IT HERE</a>
-    </div>
-  </div>
-
-  <div style="background: #1a1a1a; color: #f2e8d5">
-    <div class="pad" style="max-width: 1240px; margin: 0 auto; padding: 56px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
-      <div style="display: flex; flex-direction: column; gap: 14px">
-        <div style="font-family: 'Permanent Marker', cursive; font-size: 24px; color: #f2e8d5">Big hug and Merry Christmas,</div>
-        <div class="foot" style="font-family: Anton, sans-serif; font-size: 52px; line-height: 1">MARLY &amp; PANA</div>
-      </div>
-      <div class="footr" style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px">
-        <img src="img/logo-blanco.png" alt="TAMALOVE" style="height: 64px; width: auto">
-        <div style="font-size: 14px; color: #f2e8d5">Questions? <a href="mailto:info@rainbowlobster.org" style="color: #f2e8d5">info@rainbowlobster.org</a> · Instagram <a href="https://instagram.com/sarrechedera" style="color: #f2e8d5">@sarrechedera</a></div>
-        <div style="font-size: 13px; color: #cbbfa8">Organized with Rainbow Lobster Activista, a nonprofit organization.</div>
-      </div>
+<div class="wrap" style="padding-top:32px">
+  <div class="hero">
+    <img src="img/d23-grupo.jpg" alt="TAMALOVE volunteers together on San Pedro Street, December 23, 2026">
+    <div class="shade" aria-hidden="true"></div>
+    <div class="hcont">
+      <img src="img/logo-blanco.png" class="hlogo" alt="TAMALOVE">
+      <div class="badge">DECEMBER 23, 2026</div>
+      <h1>THANK YOU. 1,300 HOT TAMALES ON SKID ROW.</h1>
     </div>
   </div>
 </div>
+
+<div class="wrap">
+  <div class="stats">
+    <div><div class="n">1,300</div><div class="l">HOT TAMALES</div></div>
+    <div><div class="n">50+</div><div class="l">VOLUNTEERS</div></div>
+    <div><div class="n">6</div><div class="l">TEAMS ON FOOT</div></div>
+    <div style="flex-direction:column;gap:10px;justify-content:center"><a class="btn dark" href="#video" style="width:100%;box-sizing:border-box">▶ WATCH THE VIDEO</a></div>
+  </div>
+</div>
+
+<section id="video" class="video">
+  <div class="wrap in">
+    <div class="txt">
+      <div class="kicker" style="color:#f2b8c0">THE VIDEO · 1:23</div>
+      <h2 class="big">TAMALOVE 2026</h2>
+      <p>Our Christmas gift to everyone who came, cooked, donated and shared. Turn the sound on: it starts with a neighbor who couldn't believe the tamales were free.</p>
+      <p style="font-size:16px;color:#a99b82">Two years ago there were three of us. This year we were more than 50.</p>
+    </div>
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="img/poster-2026.jpg">
+        <source src="video/tamalove-2026.mp4" type="video/mp4">
+        Your browser can't play this video.
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="wrap story">
+  <h2 class="big">THANK YOU FOR BEING THERE.</h2>
+  <div class="body">
+    <div class="marker">What a day, friends.</div>
+    <p>On Wednesday, December 23, we set up our red table at 647 S San Pedro Street, in Skid Row, Los Angeles. More than 50 volunteers showed up: whole families, kids in aprons, friends of friends, people who heard about it the week before.</p>
+    <p>At 11:30 the tamales arrived hot, cooked by Rosita, our tamalera from Oaxaca. We filled the coolers and six teams walked the blocks around San Pedro, San Julian, Crocker and Towne, with music playing, so the tamales would reach the people who couldn't come to us. The rest of the crew stayed at the table serving everyone who came by.</p>
+    <p>Every tamal went out on a plate, with a fork, a napkin and a bottle of water. Our neighbors joked with us, danced a little and told us their stories. The tamales ran out before the line did.</p>
+    <p>Our goal was 1,500. Rosita cooked nonstop and got to 1,300, which is a lot of tamales and a lot of full plates. Thank you to every volunteer, every donor, and every neighbor who welcomed us.</p>
+  </div>
+</section>
+
+<section id="photos" class="wrap">
+  <div class="gal">
+    <figure><img src="img/d23-mesa.jpg" alt="The TAMALOVE table ready with water, plates and the speaker" loading="lazy"><figcaption>11 am. The table is ready.</figcaption></figure>
+    <figure><img src="img/d23-v-vecina.jpg" alt="A neighbor smiles as she walks by the table with her plate" loading="lazy"><figcaption>Merry Christmas, neighbor.</figcaption></figure>
+    <figure class="l"><img src="img/d23-equipo-chavos.jpg" alt="A team of teenage volunteers in red aprons" loading="lazy"><figcaption>One of our six walking teams.</figcaption></figure>
+    <div class="card w"><div>1,300 TAMALES. ONE PLATE AT A TIME.</div></div>
+    <figure><img src="img/d23-entrega-1.jpg" alt="A volunteer hands a bottle of water to a neighbor holding his tamal" loading="lazy"><figcaption>A tamal, a fork, a napkin and water.</figcaption></figure>
+    <figure><img src="img/d23-familia-mesa.jpg" alt="A mom and her two kids getting plates ready at the table" loading="lazy"><figcaption>Kids ran the plates.</figcaption></figure>
+    <figure class="l"><img src="img/d23-vecina-risa.jpg" alt="A neighbor laughs holding her tamal next to volunteers" loading="lazy"><figcaption>The best part of the day.</figcaption></figure>
+    <figure><img src="img/d23-hielera-nino.jpg" alt="Volunteers refill a cooler on wheels on the sidewalk" loading="lazy"><figcaption>Refilling the cooler.</figcaption></figure>
+    <figure><img src="img/d23-v-risa.jpg" alt="A volunteer laughs carrying plates of tamales" loading="lazy"><figcaption>Hot and ready.</figcaption></figure>
+    <figure><img src="img/d23-voluntarias.jpg" alt="Volunteers in aprons and Santa hats at the table" loading="lazy"><figcaption>The table crew.</figcaption></figure>
+    <figure><img src="img/d23-entrega-2.jpg" alt="A volunteer offers a tamal to a neighbor on the sidewalk" loading="lazy"><figcaption>Out on the blocks.</figcaption></figure>
+    <figure><img src="img/d23-carrito.jpg" alt="A father and son with coolers on a wagon" loading="lazy"><figcaption>Coolers on wheels.</figcaption></figure>
+    <figure><img src="img/d23-v-vecino.jpg" alt="A neighbor walks away with his tamal" loading="lazy"><figcaption>Lunch is served.</figcaption></figure>
+    <figure><img src="img/d23-v-mesa.jpg" alt="A volunteer smiles while serving at the table" loading="lazy"><figcaption>Serving at the base.</figcaption></figure>
+    <figure><img src="img/d23-mesa-agua.jpg" alt="A girl sets out water bottles behind the TAMALOVE tablecloth" loading="lazy"><figcaption>Water for everyone.</figcaption></figure>
+    <figure><img src="img/d23-chavos-carrito.jpg" alt="Young volunteers with their cooler cart" loading="lazy"><figcaption>Ready to walk.</figcaption></figure>
+    <div class="card" style="background:#1a1a1a"><div>MUSIC, HUGS AND A LOT OF LAUGHTER.</div></div>
+    <figure><img src="img/d23-mesa-selfie.jpg" alt="Volunteers take a selfie by the table" loading="lazy"><figcaption>Selfie break.</figcaption></figure>
+    <figure class="l"><img src="img/d23-pareja.jpg" alt="Two volunteers in aprons smile on the street" loading="lazy"></figure>
+    <figure><img src="img/d23-tres.jpg" alt="Three volunteers in aprons" loading="lazy"></figure>
+    <figure><img src="img/d23-amigos.jpg" alt="Two volunteers laughing together" loading="lazy"></figure>
+    <figure class="l"><img src="img/d23-equipo-selfie.jpg" alt="A walking team's selfie" loading="lazy"><figcaption>Team selfie.</figcaption></figure>
+    <figure class="l"><img src="img/d23-mesa-grupo.jpg" alt="Volunteers lined up by the table" loading="lazy"><figcaption>See you next year!</figcaption></figure>
+  </div>
+</section>
+
+<section id="numbers" class="wrap numbers">
+  <div class="kicker" style="color:#c8102e">FOR OUR DONORS</div>
+  <h2 class="big">THE NUMBERS</h2>
+  <p style="font-size:18px;line-height:1.6;max-width:720px;margin-top:14px">Every dollar we raised on GoFundMe for 2026, and where it went.</p>
+  <div class="numgrid">
+    <div class="ledger">
+      <table>
+        <tr><td>Donated on GoFundMe in 2026</td><td class="amt">$2,694.00</td></tr>
+        <tr><td>GoFundMe fees</td><td class="amt">−$88.07</td></tr>
+        <tr class="sub"><td>What we received</td><td class="amt">$2,605.93</td></tr>
+        <tr><td>1,300 tamales from Rosita<br><span class="note">$1.50 each</span></td><td class="amt">$1,950.00</td></tr>
+        <tr><td>A thank-you to Rosita for her work</td><td class="amt">$300.00</td></tr>
+        <tr><td>Plates, forks, napkins and water</td><td class="amt">$142.55</td></tr>
+        <tr class="sub"><td>Total spent</td><td class="amt">$2,392.55</td></tr>
+        <tr class="total"><td>Saved for TAMALOVE 2027</td><td class="amt">$213.38</td></tr>
+      </table>
+    </div>
+    <div class="side">
+      <div class="tile" style="background:#c8102e;color:#f2e8d5"><div class="n">1,300</div><div class="l">hot tamales handed out, each with a plate, fork, napkin and water. Our goal was 1,500.</div></div>
+      <div class="tile" style="background:#fff8ec"><div class="n" style="color:#c8102e">$213.38</div><div class="l">left over. It stays in the account as the seed for next year's tamales.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="history" class="wrap history">
+  <div class="kicker" style="color:#c8102e">HOW WE GOT HERE</div>
+  <h2 class="big">OUR STORY</h2>
+  <div class="hgrid">
+    <div class="year">
+      <div class="top">
+        <div style="flex:1">
+          <div class="y">2025</div>
+          <div class="h">1,000 TAMALES. 17 DONORS.</div>
+          <p>Our second year. A few families, a painted table and a tent on San Pedro Street. Seventeen donors paid for 1,000 tamales, "made with care, shared with dignity," as we wrote to them that night.</p>
+        </div>
+        <div class="short"><iframe src="https://www.youtube.com/embed/If1SiCDUPpc" title="TAMALOVE 2025" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      </div>
+      <div class="pics">
+        <img src="img/2026-mesa-carpa.jpg" alt="Volunteers serving under the tent in 2025" loading="lazy">
+        <img src="img/2026-mesa-reparto.jpg" alt="Handing out tamales at the painted table in 2025" loading="lazy">
+        <img src="img/2026-selfie-grupal.jpg" alt="Volunteer families in 2025" loading="lazy">
+      </div>
+    </div>
+    <div class="year">
+      <div class="top">
+        <div style="flex:1">
+          <div class="y">2024</div>
+          <div class="h">YEAR ONE. ONE COOLER.</div>
+          <p>It started with three of us, hand-painted signs, one cooler and a lot of gloves. We heated the tamales ourselves the night before and walked Skid Row wishing everyone a Feliz Navidad.</p>
+        </div>
+        <div class="short"><iframe src="https://www.youtube.com/embed/Wu3XEQaVt9o" title="TAMALOVE year one, 2024" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      </div>
+      <div class="pics">
+        <img src="img/pintando-letrero.jpg" alt="Painting the sign by hand" loading="lazy">
+        <img src="img/ano1-selfie-letreros.jpg" alt="Holding the hand-painted signs" loading="lazy">
+        <img src="img/ano1-chavos-mesa-recorte.jpg" alt="Young volunteers at the cooler" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap in">
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <h2 class="big">SEE YOU IN 2027.</h2>
+      <p>We are already thinking about next December. Follow along on Instagram to hear when sign-ups open.</p>
+    </div>
+    <div class="acts">
+      <a class="btn" href="https://instagram.com/sarrechedera" target="_blank" rel="noopener" style="background:#f2e8d5;color:#c8102e">FOLLOW ON INSTAGRAM</a>
+      <a class="btn" href="#video" style="border:4px solid #f2e8d5;color:#f2e8d5;padding:10px 20px">WATCH THE VIDEO AGAIN</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap in">
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="marker" style="font-size:24px">Big hug and Merry Christmas,</div>
+      <div class="anton" style="font-size:52px;line-height:1">MARLY &amp; PANA</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <img src="img/logo-blanco.png" alt="TAMALOVE" style="height:64px;width:auto;align-self:flex-start">
+      <div style="font-size:14px">Questions? <a href="mailto:info@rainbowlobster.org">info@rainbowlobster.org</a> · Instagram <a href="https://instagram.com/sarrechedera">@sarrechedera</a></div>
+      <div style="font-size:13px;color:#cbbfa8">Organized with Rainbow Lobster Activista, a nonprofit organization.</div>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
