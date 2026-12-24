@@ -55,7 +55,7 @@ p{margin:0}
 .video .txt{flex:1 1 380px;max-width:520px;display:flex;flex-direction:column;gap:22px}
 .video .txt p{font-size:20px;line-height:1.55;color:#d9ccb3}
 .player{flex:0 1 460px;width:460px;max-width:100%;border:4px solid #f2e8d5;background:#000;box-sizing:border-box}
-.player video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.player video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
 /* story */
 .story{padding-top:90px;padding-bottom:70px;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
 .story h2{flex:1 1 360px;color:#c8102e;font-size:96px;line-height:.92}
@@ -65,6 +65,7 @@ p{margin:0}
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:260px;grid-auto-flow:dense;gap:14px}
 .gal figure{margin:0;position:relative;border:4px solid #1a1a1a;background:#1a1a1a;grid-row:span 2;overflow:hidden}
 .gal figure.l{grid-row:span 1}
+.gal figure.w{grid-column:span 2;grid-row:span 2}
 .gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(26,26,26,.6);color:#f2e8d5;font-size:12px;font-weight:500;padding:3px 7px;max-width:85%}
 .gal .card{background:#c8102e;color:#f2e8d5;border:4px solid #1a1a1a;padding:26px;display:flex;align-items:flex-end}
@@ -120,7 +121,7 @@ p{margin:0}
 .video .in{padding-top:56px;padding-bottom:56px;gap:32px}
 .video .txt p{font-size:18px}
 .story{padding-top:64px;padding-bottom:48px;gap:28px}.story .body{font-size:18px}
-.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:10px}.gal .card{padding:16px}.gal .card div{font-size:24px}.gal .card.w{grid-column:1/-1}
+.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px;gap:10px}.gal .card{padding:16px}.gal .card div{font-size:24px}.gal .card.w{grid-column:1/-1}.gal figure.w{grid-row:span 1}
 .gal figcaption{font-size:10px}
 .numbers,.history{padding-top:72px}
 .ledger{padding:22px 20px}.ledger table{font-size:16px}
@@ -191,8 +192,14 @@ p{margin:0}
 
 <section id="photos" class="wrap">
   <div class="gal">
-    <figure><img src="img/d23-mesa.jpg" alt="The TAMALOVE table ready with water, plates and the speaker" loading="lazy"><figcaption>11 am. The table is ready.</figcaption></figure>
-    <figure><img src="img/d23-v-vecina.jpg" alt="A neighbor smiles as she walks by the table with her plate" loading="lazy"><figcaption>Merry Christmas, neighbor.</figcaption></figure>
+    <figure class="w"><img src="img/d23-selfie-todos.jpg" alt="Selfie of all the volunteers celebrating on San Pedro Street" loading="lazy"><figcaption>All of us, right after.</figcaption></figure>
+    <figure><img src="img/d23-charolas.jpg" alt="Volunteers fill trays with hot tamales" loading="lazy"><figcaption>Hot tamales into the trays.</figcaption></figure>
+    <figure><img src="img/d23-voluntaria-lentes.jpg" alt="A volunteer smiles on the sidewalk" loading="lazy"></figure>
+    <figure class="l"><img src="img/d23-grupo-pared.jpg" alt="Volunteers in aprons lined up by the wall" loading="lazy"><figcaption>Team photo.</figcaption></figure>
+    <figure><img src="img/d23-mesa-lado.jpg" alt="Kids and adults serving at the table" loading="lazy"><figcaption>The base table, all hands.</figcaption></figure>
+    <figure><img src="img/d23-gorros.jpg" alt="Four volunteers in Christmas hats take a selfie" loading="lazy"></figure>
+    <figure><img src="img/d23-voluntaria-risa.jpg" alt="A volunteer laughs at the table" loading="lazy"></figure>
+    <figure><img src="img/d23-chavos-agua.jpg" alt="Teen volunteers with water bottles by the car" loading="lazy"><figcaption>Water for every plate.</figcaption></figure>
     <figure class="l"><img src="img/d23-equipo-chavos.jpg" alt="A team of teenage volunteers in red aprons" loading="lazy"><figcaption>One of our six walking teams.</figcaption></figure>
     <div class="card w"><div>1,300 TAMALES. ONE PLATE AT A TIME.</div></div>
     <figure><img src="img/d23-entrega-1.jpg" alt="A volunteer hands a bottle of water to a neighbor holding his tamal" loading="lazy"><figcaption>A tamal, a fork, a napkin and water.</figcaption></figure>
@@ -203,9 +210,10 @@ p{margin:0}
     <figure><img src="img/d23-voluntarias.jpg" alt="Volunteers in aprons and Santa hats at the table" loading="lazy"><figcaption>The table crew.</figcaption></figure>
     <figure><img src="img/d23-entrega-2.jpg" alt="A volunteer offers a tamal to a neighbor on the sidewalk" loading="lazy"><figcaption>Out on the blocks.</figcaption></figure>
     <figure><img src="img/d23-carrito.jpg" alt="A father and son with coolers on a wagon" loading="lazy"><figcaption>Coolers on wheels.</figcaption></figure>
+    <figure><img src="img/d23-mesa.jpg" alt="The TAMALOVE table ready with water, plates and the speaker" loading="lazy"><figcaption>11 am. The table is ready.</figcaption></figure>
+    <figure><img src="img/d23-v-vecina.jpg" alt="A neighbor smiles as she walks by the table with her plate" loading="lazy"><figcaption>Merry Christmas, neighbor.</figcaption></figure>
     <figure><img src="img/d23-v-vecino.jpg" alt="A neighbor walks away with his tamal" loading="lazy"><figcaption>Lunch is served.</figcaption></figure>
     <figure><img src="img/d23-v-mesa.jpg" alt="A volunteer smiles while serving at the table" loading="lazy"><figcaption>Serving at the base.</figcaption></figure>
-    <figure><img src="img/d23-mesa-agua.jpg" alt="A girl sets out water bottles behind the TAMALOVE tablecloth" loading="lazy"><figcaption>Water for everyone.</figcaption></figure>
     <figure><img src="img/d23-chavos-carrito.jpg" alt="Young volunteers with their cooler cart" loading="lazy"><figcaption>Ready to walk.</figcaption></figure>
     <div class="card" style="background:#1a1a1a"><div>MUSIC, HUGS AND A LOT OF LAUGHTER.</div></div>
     <figure><img src="img/d23-mesa-selfie.jpg" alt="Volunteers take a selfie by the table" loading="lazy"><figcaption>Selfie break.</figcaption></figure>
