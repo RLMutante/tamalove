@@ -104,6 +104,19 @@ p{margin:0}
 .year p{font-size:16px;line-height:1.6}
 .year .pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:4px solid #1a1a1a;margin-top:auto}
 .year .pics img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
+.ylink{background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+.ylink:hover{color:#1a1a1a}
+.year .pics{cursor:pointer}
+.ymore{display:block;width:100%;border:0;border-top:4px solid #1a1a1a;background:#1a1a1a;color:#f2e8d5;font-family:Anton,sans-serif;font-size:20px;padding:14px;cursor:pointer}
+.ymore:hover{background:#c8102e}
+.ydlg{width:min(1100px,94vw);max-height:90vh;border:4px solid #1a1a1a;padding:0;background:#f2e8d5}
+.ydlg::backdrop{background:rgba(20,14,10,.8)}
+.ybar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:#f2e8d5;border-bottom:4px solid #1a1a1a;z-index:1}
+.yclose{border:0;background:#1a1a1a;color:#f2e8d5;font-size:22px;width:44px;height:44px;cursor:pointer}
+.ygrid{columns:3;column-gap:12px;padding:16px}
+.ygrid figure{margin:0 0 12px;break-inside:avoid;border:4px solid #1a1a1a}
+.ygrid img{display:block;width:100%;height:auto}
+@media (max-width:720px){.ygrid{columns:1}.ybar .anton{font-size:30px!important}}
 /* next */
 .next{margin-top:100px;background:#c8102e;color:#f2e8d5}
 .next .in{padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:space-between}
@@ -286,32 +299,34 @@ p{margin:0}
     <div class="year">
       <div class="top">
         <div style="flex:1">
-          <div class="y">2025</div>
+          <button type="button" class="y ylink" data-y="y2025">2025</button>
           <div class="h">1,000 TAMALES. 17 DONORS.</div>
-          <p>Two families of our closest friends joined us and made a second TAMALOVE possible. Seventeen donors paid for 1,000 tamales, served from a painted table on San Pedro Street.</p>
+          <p>Two families of our closest friends joined us and made a second TAMALOVE possible. We spray-painted our TAMALOVE sign by hand, the graffiti our logo comes from, and seventeen donors paid for 1,000 tamales.</p>
         </div>
         <div class="short"><iframe src="https://www.youtube.com/embed/If1SiCDUPpc" title="TAMALOVE 2025" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       </div>
-      <div class="pics">
+      <div class="pics" role="button" tabindex="0">
         <img src="img/2026-mesa-carpa.jpg" alt="Volunteers serving under the tent in 2025" loading="lazy">
         <img src="img/2026-mesa-reparto.jpg" alt="Handing out tamales at the painted table in 2025" loading="lazy">
-        <img src="img/2026-selfie-grupal.jpg" alt="Volunteer families in 2025" loading="lazy">
+        <img src="img/pintando-letrero.jpg" alt="Spray-painting the TAMALOVE sign" loading="lazy">
       </div>
+      <button type="button" class="ymore" data-y="y2025">SEE ALL 9 PHOTOS FROM 2025 →</button>
     </div>
     <div class="year">
       <div class="top">
         <div style="flex:1">
-          <div class="y">2024</div>
+          <button type="button" class="y ylink" data-y="y2024">2024</button>
           <div class="h">YEAR ONE. TWO NIGHTS.</div>
-          <p>The first night there were three of us, with hand-painted signs and one cooler. The next day we came back, and this time we were seven.</p>
+          <p>The first night there were three of us, with neon signs we lettered by hand with markers, and one cooler. The next day we came back, and this time we were seven.</p>
         </div>
         <div class="short"><iframe src="https://www.youtube.com/embed/Wu3XEQaVt9o" title="TAMALOVE year one, 2024" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       </div>
-      <div class="pics">
-        <img src="img/pintando-letrero.jpg" alt="Painting the sign by hand" loading="lazy">
+      <div class="pics" role="button" tabindex="0">
+        <img src="img/ano1-mesa-preparando-1.jpg" alt="Getting the plates ready at night" loading="lazy">
         <img src="img/ano1-selfie-letreros.jpg" alt="Holding the hand-painted signs" loading="lazy">
         <img src="img/ano1-chavos-mesa-recorte.jpg" alt="Young volunteers at the cooler" loading="lazy">
       </div>
+      <button type="button" class="ymore" data-y="y2024">SEE ALL 4 PHOTOS FROM 2024 →</button>
     </div>
   </div>
 </section>
@@ -343,5 +358,17 @@ p{margin:0}
   </div>
 </footer>
 
+<dialog id="y2025" class="ydlg"><div class="ybar"><div class="anton" style="font-size:44px;line-height:1">TAMALOVE 2025</div><button type="button" class="yclose" aria-label="Close">✕</button></div><div class="ygrid"><figure><img src="img/pintando-letrero.jpg" alt="Spray-painting the TAMALOVE sign" loading="lazy"></figure><figure><img src="img/stencil-tamalove.jpg" alt="The TAMALOVE stencil" loading="lazy"></figure><figure><img src="img/letrero-tamalove-free.jpg" alt="The finished TAMALOVE FREE sign" loading="lazy"></figure><figure><img src="img/2026-mesa-carpa.jpg" alt="Volunteers serving under the tent" loading="lazy"></figure><figure><img src="img/2026-mesa-reparto.jpg" alt="Handing out tamales at the painted table" loading="lazy"></figure><figure><img src="img/2026-portada.jpg" alt="A neighbor receives a tamal" loading="lazy"></figure><figure><img src="img/2026-retrato-mujer.jpg" alt="A neighbor waves hello" loading="lazy"></figure><figure><img src="img/2026-selfie-grupal.jpg" alt="Volunteer families" loading="lazy"></figure><figure><img src="img/hielera-tamales.jpg" alt="A cooler full of tamales" loading="lazy"></figure></div></dialog>
+<dialog id="y2024" class="ydlg"><div class="ybar"><div class="anton" style="font-size:44px;line-height:1">TAMALOVE 2024</div><button type="button" class="yclose" aria-label="Close">✕</button></div><div class="ygrid"><figure><img src="img/ano1-selfie-letreros.jpg" alt="Neon hand-lettered signs, first night" loading="lazy"></figure><figure><img src="img/ano1-mesa-preparando-1.jpg" alt="Getting the plates ready at night" loading="lazy"></figure><figure><img src="img/ano1-mesa-preparando-2.jpg" alt="Serving from the cooler" loading="lazy"></figure><figure><img src="img/ano1-chavos-mesa-recorte.jpg" alt="Young volunteers at the cooler, day two" loading="lazy"></figure></div></dialog>
+<script>
+document.querySelectorAll('.year').forEach(function(card){
+  var id=(card.querySelector('[data-y]')||{}).dataset; if(!id) return; var d=document.getElementById(id.y);
+  card.querySelectorAll('[data-y], .pics').forEach(function(el){el.addEventListener('click',function(){d.showModal();});});
+});
+document.querySelectorAll('.ydlg').forEach(function(d){
+  d.querySelector('.yclose').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d) d.close();});
+});
+</script>
 </body>
 </html>
